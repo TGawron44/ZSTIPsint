@@ -2,6 +2,7 @@
     font-size: 20px;
     a {
     text-decoration: none;
+    box-sizing: border-box;
 }
 }
 .inline{
@@ -92,4 +93,19 @@ nav ul{
 }
 .liść{
     list-style-image: url(img/punktor.jpg);
+}
+h1{
+    background-color: darkmagenta;
+    color: aqua;
+    width: 150px;
+    height: 100px;
+    border: 2px solid darkkhaki
+}
+span{
+      background-color: darkmagenta;
+    color: aqua;
+    width: 100px;
+    height: 100px;
+    border: 2px solid darkkhaki
+    
 }
